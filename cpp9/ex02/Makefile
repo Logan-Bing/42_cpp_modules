@@ -1,4 +1,4 @@
-NAME = RPN
+NAME = PmergeMe
 CC = c++
 CFLAGS = -std=c++98 -Wall -Wextra -Werror
 
@@ -14,7 +14,7 @@ SRCS = $(addprefix $(SRCS_DIR), main.cpp PmergeMe.cpp)
 OBJS = $(addprefix $(BUILD_DIR), $(SRCS:.cpp=.o))
 HEADERS = $(addprefix $(HEADER_DIR), PmergeMe.hpp) $(UTILS_DIR)Debug.hpp
 
-TEST_NAME = rpn_test
+TEST_NAME = $(NAME)_test
 TEST_DIR = tests/
 TEST_LIB_DIR = $(TEST_DIR)cpputest/lib
 ifneq ($(filter Linux-%,$(PLATFORM)),)
